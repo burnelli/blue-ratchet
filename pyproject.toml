@@ -1,0 +1,14 @@
+[project]
+name = "prosthesis"
+version = "0.1.0"
+description = "Executive-function prosthesis Telegram bot (multi-tenant, BYO Anthropic key)"
+requires-python = ">=3.11"
+dependencies = [
+    "python-telegram-bot>=21.0",
+    "apscheduler>=3.10",
+    "anthropic>=0.34",
+    "cryptography>=42.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
